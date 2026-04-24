@@ -1,0 +1,10 @@
+qdrant-client
+
+sentence-transformers
+
+pydantic
+pydantic_core
+
+pyPDF2
+
+Pillow
